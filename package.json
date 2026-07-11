@@ -1,0 +1,25 @@
+{
+  "name": "re-array",
+  "version": "1.0.0",
+  "description": "A lightweight utility replicating standard JavaScript Array prototype methods.",
+  "license": "ISC",
+  "author": "Pegah Hedayati",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "array",
+    "utilities",
+    "reduce",
+    "flatMap",
+    "some",
+    "every",
+    "find",
+    "from",
+    "isArray",
+    "concat",
+    "pure-functions"
+  ],
+  "scripts": {
+    "dev": "node --watch index.js"
+  }
+}
