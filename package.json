@@ -1,5 +1,5 @@
 {
-  "name": "re-array",
+  "name": "@p-e-g-a-h/re-array",
   "version": "1.0.0",
   "description": "A lightweight utility replicating standard JavaScript Array prototype methods.",
   "license": "ISC",
